@@ -1,0 +1,17 @@
+body{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: lightgray;
+}
+
+input{
+    width: 100px;
+}
+
+button{
+    padding: 5px;
+}
+
+#resposta{
+    margin-top: 20px;
+}

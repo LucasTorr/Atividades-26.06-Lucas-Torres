@@ -1,6 +1,10 @@
-console.log("Seja bem-vindo Mago, doido pra aprender a tabuada?");
-let numero = 50;
+function mostrarTabuada() // Ao clicar no botão
+{
 
-for (let i = 1; i <= 10; i++) {
-    console.log(numero + " x " + i + " = " + (numero * i));
+    let numero = document.getElementById("numeroTabuada").value; // get encontrar elemento por id
+    let texto = "";
+    for(let i = 1; i <= 10; i++){
+        texto = texto + numero + " x " + i + " = " + (numero * i) + "<br>";
+    }
+    document.getElementById("respostaTabuada").innerHTML = texto; // inner trazer o conteúdo
 }

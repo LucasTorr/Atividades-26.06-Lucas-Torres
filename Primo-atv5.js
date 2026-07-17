@@ -1,17 +1,26 @@
-console.log("Esse foi cabuloso, vamos verificar se o seu número é primo ou não.");
-let numero = 17;
-let primo = true;
+function mostrarPrimo(){
 
-for (let i = 2; i < numero; i++) {
+    let numero = document.getElementById("numeroPrimo").value;
+    let primo = true;
 
-    if (numero % i == 0) {
-        primo = false;
+    for(let i = 2; i < numero; i++){
+
+        if(numero % i == 0){
+            primo = false;
+        }
+
     }
 
-}
+    if(primo == true && numero > 1){
 
-if (primo == true && numero > 1) {
-    console.log("É primo");
-} else {
-    console.log("Não é primo");
+        document.getElementById("respostaPrimo").innerHTML =
+        "O número é primo.";
+
+    }else{
+
+        document.getElementById("respostaPrimo").innerHTML =
+        "O número não é primo.";
+
+    }
+
 }

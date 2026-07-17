@@ -1,9 +1,15 @@
-console.log("Vamos relembrar o fatorial e calular ele? Digite o número abaixo.");
-let numero = 8;
-let fatorial = 1;
+function mostrarFatorial(){
 
-for (let i = 1; i <= numero; i++) {
-    fatorial = fatorial * i;
+    let numero = document.getElementById("numeroFatorial").value;
+    let fatorial = 1;
+
+    for(let i = 1; i <= numero; i++){
+
+        fatorial = fatorial * i;
+
+    }
+
+    document.getElementById("respostaFatorial").innerHTML =
+    "Fatorial = " + fatorial;
+
 }
-
-console.log(fatorial);
