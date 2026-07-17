@@ -8,3 +8,7 @@ function mostrarTabuada() // Ao clicar no botão
     }
     document.getElementById("respostaTabuada").innerHTML = texto; // inner trazer o conteúdo
 }
+
+let botao = document.getElementById("botaoTabuada");
+
+botao.addEventListener("click", mostrarTabuada);
